@@ -1,0 +1,19 @@
+{
+    "version": "0.1.0-beta.2",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/vulcanshen/catree/releases/download/v0.1.0-beta.2/catree-0.1.0-beta.2-windows-x64-portable.zip",
+            "hash": "f8d0ecefa77f7cef67a590a3bf7e82fe63dc69e6063776fc284be15cc2897bb0",
+            "extract_dir": "Catree"
+        }
+    },
+    "shortcuts": [
+        [
+            "Catree.exe",
+            "Catree"
+        ]
+    ],
+    "homepage": "https://github.com/vulcanshen/catree",
+    "description": "Catree: a git GUI with paw prints in its graph",
+    "license": "GPL-3.0-only"
+}
