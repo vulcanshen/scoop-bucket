@@ -1,19 +1,19 @@
 {
-    "version": "4.1.3",
+    "version": "4.1.4",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vulcanshen/kbu/releases/download/v4.1.3/kbu_4.1.3_windows_amd64.zip",
+            "url": "https://github.com/vulcanshen/kbu/releases/download/v4.1.4/kbu_4.1.4_windows_amd64.zip",
             "bin": [
                 "kbu.exe"
             ],
-            "hash": "2b596afaa12056b3c7dcc45e5099ffef3670873130aba6e118639123aba83ca6"
+            "hash": "cdf3b6bba4ce72bf36b597f28b8f14122dba2a69edc9b732cd699776d82c8e65"
         },
         "arm64": {
-            "url": "https://github.com/vulcanshen/kbu/releases/download/v4.1.3/kbu_4.1.3_windows_arm64.zip",
+            "url": "https://github.com/vulcanshen/kbu/releases/download/v4.1.4/kbu_4.1.4_windows_arm64.zip",
             "bin": [
                 "kbu.exe"
             ],
-            "hash": "1ceb44f648ccbac9aabf97c210492726fc0d52d1fd8e5b745e94247087e6bad5"
+            "hash": "1e2b94a2469b532e8ee8e6466d1f4e7bf306700d76ac5dcf808e15df3715c2a1"
         }
     },
     "homepage": "https://github.com/vulcanshen/kbu",
