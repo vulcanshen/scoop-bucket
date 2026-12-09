@@ -1,9 +1,9 @@
 {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vulcanshen/catree/releases/download/v1.1.0/catree-windows-x64-portable.zip",
-            "hash": "9508287ca10f67d7c435ecfb7ac422210cdabc641ec1cd568ec5147c96f347dd",
+            "url": "https://github.com/vulcanshen/catree/releases/download/v1.1.1/catree-windows-x64-portable.zip",
+            "hash": "78ea5567843af59fae16c5377dc9dd84a49405fa6ea9730475ecfc902b4472e3",
             "extract_dir": "Catree"
         }
     },
