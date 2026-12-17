@@ -1,19 +1,19 @@
 {
-    "version": "0.3.2",
+    "version": "0.4.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vulcanshen/tetru/releases/download/v0.3.2/tetru_0.3.2_windows_amd64.zip",
+            "url": "https://github.com/vulcanshen/tetru/releases/download/v0.4.0/tetru_0.4.0_windows_amd64.zip",
             "bin": [
                 "tetru.exe"
             ],
-            "hash": "6b961dfbab67444afa0e88b6409203fa59803d1f61403920cb9db4970a66b5d1"
+            "hash": "8451830ab76e6e9f5a16f723e3a2e171c0cec6a639584f6a3c9ce28f2a4bf9dd"
         },
         "arm64": {
-            "url": "https://github.com/vulcanshen/tetru/releases/download/v0.3.2/tetru_0.3.2_windows_arm64.zip",
+            "url": "https://github.com/vulcanshen/tetru/releases/download/v0.4.0/tetru_0.4.0_windows_arm64.zip",
             "bin": [
                 "tetru.exe"
             ],
-            "hash": "383bd309e37e9cacc0ba53dd9e57af02c59bbe61addcd23fc9ea37e870ffb31c"
+            "hash": "a7b011b3a36f79954ab249499fd8e5e72bf22519b7f2618b6613128e7fd52f80"
         }
     },
     "homepage": "https://github.com/vulcanshen/tetru",
