@@ -1,19 +1,19 @@
 {
-    "version": "0.3.0",
+    "version": "0.3.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vulcanshen/gittu/releases/download/v0.3.0/gittu_0.3.0_windows_amd64.zip",
+            "url": "https://github.com/vulcanshen/gittu/releases/download/v0.3.1/gittu_0.3.1_windows_amd64.zip",
             "bin": [
                 "gittu.exe"
             ],
-            "hash": "dc7729044d5603236736f9981971786639c545ee1f778344f10b4f8f1d7a7712"
+            "hash": "6636e0b553b1836f548df363f86f0acd29f05de5ceda93584a8600fb8c7dbd0c"
         },
         "arm64": {
-            "url": "https://github.com/vulcanshen/gittu/releases/download/v0.3.0/gittu_0.3.0_windows_arm64.zip",
+            "url": "https://github.com/vulcanshen/gittu/releases/download/v0.3.1/gittu_0.3.1_windows_arm64.zip",
             "bin": [
                 "gittu.exe"
             ],
-            "hash": "2223e136fae7361b8cc2c0c7764595f8527bf1fe62da15342bec16b531c15907"
+            "hash": "e8344a8e3461e43fe19ab94896700f969161e0999e2c3be947af19374705aa2a"
         }
     },
     "homepage": "https://github.com/vulcanshen/gittu",
